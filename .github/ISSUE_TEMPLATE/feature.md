@@ -1,5 +1,5 @@
 ---
-name: 기능
+name: 기능 추가
 about: 새 기능이나 개선 작업
 title: "feat: "
 labels: enhancement
